@@ -1,0 +1,33 @@
+/* Цвет фона всей страницы */
+body {
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Цвет текста заголовков */
+h1, h2 {
+    color: #2c3e50;
+}
+
+/* Выравнивание абзацев по ширине */
+p {
+    text-align: justify;
+}
+
+/* Фиксированная ширина изображения + рамка */
+img {
+    width: 200px;
+    border: 3px solid #2c3e50;
+    display: block;
+    margin: 10px 0;
+}
+
+/* Небольшое оформление ссылок (по желанию) */
+a {
+    color: #1a73e8;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
